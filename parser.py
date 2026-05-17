@@ -43,7 +43,7 @@ def parse_decklist(filepath: str) -> list[dict]:
         result = parse_line(line)
         if result is not None:
             deck.append(result)
-        elif line and not line.startswith("//"):
+        elif line and not line.startswith("//") and " " in line:
             print(f"Warning: could not parse line, skipping: '{line}'")
     return deck
 
