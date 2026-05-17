@@ -1,13 +1,3 @@
-"""
-Usage:
-    python main.py <decklist>                        # basic analysis
-    python main.py <decklist> --format modern        # include legality check
-    python main.py <decklist> --no-price             # skip price data
-    python main.py <decklist> --output json          # output as JSON
-    python main.py <decklist> --clear-cache          # wipe cache, then analyze
-    python main.py --clear-cache                     # wipe cache and exit
-"""
-
 import argparse
 import sys
 
