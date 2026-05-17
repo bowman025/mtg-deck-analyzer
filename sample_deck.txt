@@ -1,0 +1,24 @@
+// Sample deck for testing parser.py
+
+Commander
+1 Gruul Ragebeast
+
+Creatures
+4 Llanowar Elves
+3x Elvish Mystic
+2X Steel Leaf Champion
+Shifting Ceratops x1
+
+Spells
+4 Lightning Bolt
+2x Lava Spike
+Shard Volley x3
+
+Lands
+10 Forest
+8 Mountain
+2 Rootbound Crag
+
+Sideboard
+2 Tormod's Crypt
+3x Relic of Progenitus
