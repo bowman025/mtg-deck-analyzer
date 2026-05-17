@@ -14,7 +14,6 @@ def load_file(filepath: str) -> list[str]:
         raise DecklistParseError(f"File not found: {filepath}")
     except IOError as e:
         raise DecklistParseError(f"Could not read file: {e}")
-    
 
 
 def parse_line(line: str) -> dict | None:
@@ -33,7 +32,6 @@ def parse_line(line: str) -> dict | None:
         return {"name": line, "qty": 1}
  
     return None
-    
 
 
 def parse_decklist(filepath: str) -> list[dict]:
