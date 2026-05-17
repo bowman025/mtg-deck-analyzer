@@ -60,12 +60,13 @@ def print_report(summary: dict, filename: str = ""):
             continue
         print(f"    {type_name:<14} {count}")
 
-    _section("Estimated Price")
-    prices = summary["prices"]
-    print(f"    USD  ${prices['usd']:.2f}")
-    print(f"    EUR  €{prices['eur']:.2f}")
-    if prices["missing"] > 0:
-        print(f"    ({prices['missing']} card(s) had no price data)")
+    if summary.get("prices") is not None:
+        _section("Estimated Price")
+        prices = summary["prices"]
+        print(f"    USD  ${prices['usd']:.2f}")
+        print(f"    EUR  €{prices['eur']:.2f}")
+        if prices["missing"] > 0:
+            print(f"    ({prices['missing']} card(s) had no price data)")
 
     legality = summary.get("legality")
     if legality:
