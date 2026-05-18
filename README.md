@@ -1,4 +1,4 @@
-# MtG Deck Analyzer
+# MTG Deck Analyzer
 
 A command-line tool that analyzes Magic: The Gathering decklists using the [Scryfall API](https://scryfall.com/docs/api).
 
@@ -49,7 +49,7 @@ Creatures            # section headers are ignored
 ## Project structure
 
 ```
-mtg-check/
+mtg-deck-analyzer/
 ├── main.py          # entry point, argparse
 ├── parser.py        # decklist file parsing
 ├── scryfall.py      # Scryfall API client
